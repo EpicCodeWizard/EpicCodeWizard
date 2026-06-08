@@ -15,8 +15,4 @@ I am Sarvesh Madullapalli, a full-stack developer with proficiency in Python, Ty
       src="https://github-readme-stats.hackclub.dev/api/wakatime?username=12844&api_domain=hackatime.hackclub.com&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=nord"
     />
   </div>
-  <br />
-  <div align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=EpicCodeWizard&theme=nord" alt="Trophies" />
-  </div>
 </div>
